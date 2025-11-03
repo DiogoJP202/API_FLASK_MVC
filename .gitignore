@@ -1,0 +1,58 @@
+# 🐍 Ambientes virtuais
+venv/
+.env
+.env.*
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# 🧠 Banco de dados local
+*.db
+*.sqlite3
+
+# 📦 Dependências e build
+*.egg-info/
+*.egg
+dist/
+build/
+
+# 🧪 Cache e artefatos temporários
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# 📂 Migrações (serão recriadas com flask db init)
+migrations/
+!migrations/README  # mantém o README do Alembic, se existir
+
+# 🧱 Docker
+*.pid
+*.tar
+*.gz
+*.bak
+.dockerignore
+docker-compose.override.yml
+
+# 🧰 IDEs e sistemas operacionais
+.vscode/
+.idea/
+*.iml
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# 🧪 Testes
+.coverage
+htmlcov/
+.tox/
+pytest_cache/
+.cache/
+nosetests.xml
+coverage.xml
+
+# 🧾 Outros
+__MACOSX/
